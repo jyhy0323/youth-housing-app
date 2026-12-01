@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# GitHub 100MB 제한 초과 원자료 제외 (서울 열린데이터광장 OA-21276에서 다운로드 가능)
+# 앱 실행에 필요한 정제 데이터(data/processed.pkl, 21MB)와 data/meta.json은 저장소에 포함됨
+data/서울특별시_전월세가_2025.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
